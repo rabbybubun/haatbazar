@@ -26,8 +26,6 @@
 <!-- /wp:group -->
 <!-- wp:navigation {"align":"wide","overlayMenu":"mobile","layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"center"}} -->
 <!-- wp:navigation-link {"label":"About","url":"/about/","kind":"custom"} /--><!-- wp:navigation-link {"label":"Terms","url":"/terms/","kind":"custom"} /--><!-- wp:navigation-link {"label":"Refund","url":"/returns/","kind":"custom"} /--><!-- wp:navigation-link {"label":"Contact","url":"/contact/","kind":"custom"} /--><!-- wp:navigation-link {"label":"Track Order","url":"/my-account/orders/","kind":"custom"} /-->
-<!-- wp:navigation-link {"label":"Documentation","url":"/documentation/","kind":"custom"} /-->
-<!-- wp:navigation-link {"label":"Changelog","url":"/changelog/","kind":"custom"} /-->
 <!-- /wp:navigation -->
 </header>
 <!-- /wp:group -->

@@ -26,6 +26,10 @@ Highlights:
 * Six style variations: Bazar Green (default), Navy Premium, Warm Terracotta, Rose Pink, Royal Purple, Charcoal Orange
 * Translation-ready with Bangla (bn_BD) translation included, accessibility-conscious, RTL-ready
 
+Live demo: https://haatbazar.smrabby.com/
+Documentation: https://haatbazar.smrabby.com/documentation/
+Changelog: https://haatbazar.smrabby.com/changelog/
+
 == Installation ==
 
 1. In your WordPress dashboard, go to Appearance > Themes > Add New.
@@ -65,7 +69,7 @@ Popular brands, testimonials, categories and product sections are left-right car
 The header search searches products and the search results template shows product cards with wishlist heart, sale/discount badges and prices, popular-search chips, a styled no-results state with category suggestions, and pagination. Edit popular searches and category links in the Search template in the Site Editor.
 
 = Menus: All Categories and pages menu =
-The green All Categories button opens a dropdown of your WooCommerce product categories with icons and product counts (hover on desktop, tap on mobile) — it updates automatically as you add categories. Beside it is an editable pages menu (About, Terms, Refund, Contact, Track Order, Documentation, Changelog by default — create those pages or edit the links): set your own items in Appearance > Editor > Navigation (or edit the Header template part and click the menu). On mobile the pages menu becomes a hamburger drawer. Create the About/Terms/Refund/Contact pages, or edit the links to match your page URLs.
+The green All Categories button opens a dropdown of your WooCommerce product categories with icons and product counts (hover on desktop, tap on mobile) — it updates automatically as you add categories. Beside it is an editable pages menu (About, Terms, Refund, Contact, Track Order by default — create those pages or edit the links): set your own items in Appearance > Editor > Navigation (or edit the Header template part and click the menu). On mobile the pages menu becomes a hamburger drawer. Create the About/Terms/Refund/Contact pages, or edit the links to match your page URLs.
 
 = Related products count =
 Single product pages show 3 related products by default (same category/tag, current product excluded, products only). Change how many show in Appearance > Editor > Templates > Single Product: select the Related products (Product Collection) block and set Items per page / columns in the block settings sidebar.

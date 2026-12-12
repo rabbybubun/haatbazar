@@ -73,8 +73,6 @@ if ( empty( $haatbazar_cats ) ) {
 <!-- wp:navigation-link {"label":"Refund","url":"/returns/","kind":"custom"} /-->
 <!-- wp:navigation-link {"label":"Contact","url":"/contact/","kind":"custom"} /-->
 <!-- wp:navigation-link {"label":"Track Order","url":"/my-account/orders/","kind":"custom"} /-->
-<!-- wp:navigation-link {"label":"Documentation","url":"/documentation/","kind":"custom"} /-->
-<!-- wp:navigation-link {"label":"Changelog","url":"/changelog/","kind":"custom"} /-->
 <!-- /wp:navigation -->
 <!-- wp:group {"className":"hb-drawer-extras-source","layout":{"type":"constrained"}} -->
 <div class="wp-block-group hb-drawer-extras-source">

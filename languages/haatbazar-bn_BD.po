@@ -1,0 +1,1198 @@
+# Copyright (C) 2026 Md. Rabby Islam
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: bn_BD\n"
+"Language-Team: Bangla <bn@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-12T10:05:19+00:00\n"
+"Project-Id-Version: HaatBazar 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/haatbazar\n"
+"X-Domain: haatbazar\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Theme Name of the theme
+#: style.css:2
+msgid "HaatBazar"
+msgstr "হাটবাজার"
+
+#. Theme URI of the theme
+#: style.css:3
+msgid "https://smrabby.com/haatbazar/"
+msgstr "https://smrabby.com/haatbazar/"
+
+#. Description of the theme
+#: style.css:6
+msgid "HaatBazar is a free, fast Gutenberg block theme for single-vendor WooCommerce shops. Built mobile-first for Bangladeshi and South Asian sellers: professional storefront with announcement bar, search header and category navigation, cash-on-delivery and mobile-banking friendly design, WhatsApp ordering patterns, Bangla typography (Hind Siliguri) bundled, BDT-friendly prices, sticky mobile shop bar, product patterns, flash-sale and trust-badge sections. Everything is customizable in the Site Editor: header and footer variants, section patterns, five style variations, fonts and colours. No page builder needed."
+msgstr "হাটবাজার একক বিক্রেতার WooCommerce শপের জন্য ফ্রি, দ্রুত গুটেনবার্গ ব্লক থিম। বাংলাদেশি বিক্রেতাদের জন্য মোবাইল-ফার্স্ট: অ্যানাউন্সমেন্ট বার, সার্চ হেডার, ক্যাশ অন ডেলিভারি ও মোবাইল ব্যাংকিং বান্ধব ডিজাইন, WhatsApp অর্ডার প্যাটার্ন, বাংলা ফন্ট (হিন্দ শিলিগুড়ি) সহ। সবকিছু সাইট এডিটরে কাস্টমাইজ করা যায়। পেজ বিল্ডার লাগবে না।"
+
+#. Author of the theme
+#: style.css:4
+msgid "Md. Rabby Islam"
+msgstr "মোঃ রাব্বী ইসলাম"
+
+#. Author URI of the theme
+#: style.css:5
+msgid "https://smrabby.com"
+msgstr "https://smrabby.com"
+
+#: functions.php:52
+msgid "HaatBazar Shop"
+msgstr "হাটবাজার শপ"
+
+#: functions.php:56
+msgid "HaatBazar Sections"
+msgstr "হাটবাজার সেকশন"
+
+#: patterns/announcement-bar.php:3
+msgctxt "Pattern title"
+msgid "Announcement Bar"
+msgstr "ঘোষণা বার"
+
+#: patterns/announcement-bar.php:6
+msgctxt "Pattern description"
+msgid "Top announcement bar with offer text and hotline. Edit the text in the Site Editor."
+msgstr "অফারের লেখা ও হটলাইনসহ উপরের ঘোষণা বার। সাইট এডিটরে লেখা বদলান।"
+
+#: patterns/announcement-bar.php:17
+msgid "Free delivery on orders over ৳2,000"
+msgstr "৳২,০০০-এর বেশি অর্ডারে ফ্রি ডেলিভারি"
+
+#: patterns/announcement-bar.php:17
+msgid "Cash on Delivery available"
+msgstr "ক্যাশ অন ডেলিভারি আছে"
+
+#: patterns/announcement-bar.php:18
+msgid "Hotline"
+msgstr "হটলাইন"
+
+#: patterns/best-sellers.php:3
+msgctxt "Pattern title"
+msgid "Best Sellers"
+msgstr "বেস্ট সেলার"
+
+#: patterns/best-sellers.php:6
+msgctxt "Pattern description"
+msgid "Best selling product grid."
+msgstr "সবচেয়ে বেশি বিক্রিত পণ্যের গ্রিড।"
+
+#: patterns/best-sellers.php:18
+msgid "Best sellers"
+msgstr "বেস্ট সেলার"
+
+#: patterns/best-sellers.php:19
+msgid "What everyone is buying this week."
+msgstr "এই সপ্তাহে সবাই যা কিনছেন।"
+
+#: patterns/best-sellers.php:21
+#: patterns/category-circles.php:21
+#: patterns/category-tiles.php:21
+#: patterns/combo-offers.php:21
+#: patterns/featured-products.php:21
+#: patterns/new-arrivals.php:21
+msgid "View all"
+msgstr "সব দেখুন"
+
+#: patterns/best-sellers.php:32
+#: patterns/featured-products.php:32
+#: patterns/flash-sale.php:38
+#: patterns/new-arrivals.php:32
+msgid "Add products in WooCommerce to show them here."
+msgstr "এখানে দেখাতে WooCommerce-এ পণ্য যোগ করুন।"
+
+#: patterns/brand-strip.php:3
+msgctxt "Pattern title"
+msgid "Brand Strip"
+msgstr "ব্র্যান্ড স্ট্রিপ"
+
+#: patterns/brand-strip.php:6
+msgctxt "Pattern description"
+msgid "Brand name strip. Replace with your brand names or logos."
+msgstr "ব্র্যান্ডের নামের স্ট্রিপ। আপনার ব্র্যান্ডের নাম বা লোগো বসান।"
+
+#: patterns/brand-strip.php:18
+msgid "Popular brands"
+msgstr "জনপ্রিয় ব্র্যান্ড"
+
+#: patterns/brand-strip.php:21
+msgid "Brand One"
+msgstr "ব্র্যান্ড এক"
+
+#: patterns/brand-strip.php:21
+msgid "Brand Two"
+msgstr "ব্র্যান্ড দুই"
+
+#: patterns/brand-strip.php:21
+msgid "Brand Three"
+msgstr "ব্র্যান্ড তিন"
+
+#: patterns/brand-strip.php:21
+msgid "Brand Four"
+msgstr "ব্র্যান্ড চার"
+
+#: patterns/brand-strip.php:21
+msgid "Brand Five"
+msgstr "ব্র্যান্ড পাঁচ"
+
+#: patterns/brand-strip.php:21
+msgid "Brand Six"
+msgstr "ব্র্যান্ড ছয়"
+
+#: patterns/category-circles.php:3
+msgctxt "Pattern title"
+msgid "Category Circles"
+msgstr "ক্যাটাগরি সার্কেল"
+
+#: patterns/category-circles.php:6
+msgctxt "Pattern description"
+msgid "Round category shortcuts, app-style."
+msgstr "অ্যাপ-স্টাইলের গোল ক্যাটাগরি শর্টকাট।"
+
+#: patterns/category-circles.php:18
+#: patterns/category-tiles.php:18
+msgid "Shop by category"
+msgstr "ক্যাটাগরি অনুযায়ী কিনুন"
+
+#: patterns/category-circles.php:19
+#: patterns/category-tiles.php:19
+msgid "Find what you need, fast."
+msgstr "যা দরকার, দ্রুত খুঁজুন।"
+
+#: patterns/category-circles.php:23
+#: patterns/category-tiles.php:23
+msgid "Fashion"
+msgstr "ফ্যাশন"
+
+#: patterns/category-circles.php:23
+#: patterns/category-tiles.php:23
+msgid "Gadgets"
+msgstr "গ্যাজেট"
+
+#: patterns/category-circles.php:23
+#: patterns/category-tiles.php:23
+msgid "Home & Living"
+msgstr "হোম ও লিভিং"
+
+#: patterns/category-circles.php:23
+#: patterns/category-tiles.php:23
+msgid "Beauty & Care"
+msgstr "বিউটি ও কেয়ার"
+
+#: patterns/category-circles.php:23
+msgid "Baby & Kids"
+msgstr "বেবি ও কিডস"
+
+#: patterns/category-circles.php:23
+msgid "Grocery"
+msgstr "মুদি বাজার"
+
+#: patterns/category-tiles.php:3
+msgctxt "Pattern title"
+msgid "Category Tiles"
+msgstr "ক্যাটাগরি টাইল"
+
+#: patterns/category-tiles.php:6
+msgctxt "Pattern description"
+msgid "Category tile cards."
+msgstr "ক্যাটাগরি টাইল কার্ড।"
+
+#: patterns/category-tiles.php:23
+msgid "Panjabi, saree, t-shirt"
+msgstr "পাঞ্জাবি, শাড়ি, টি-শার্ট"
+
+#: patterns/category-tiles.php:23
+msgid "Phone accessories"
+msgstr "ফোনের অ্যাক্সেসরিজ"
+
+#: patterns/category-tiles.php:23
+msgid "Kitchen and decor"
+msgstr "রান্নাঘর ও সাজসজ্জা"
+
+#: patterns/category-tiles.php:23
+msgid "Skincare essentials"
+msgstr "ত্বকের যত্নের প্রয়োজনীয় পণ্য"
+
+#: patterns/combo-offers.php:3
+msgctxt "Pattern title"
+msgid "Combo Offer Cards"
+msgstr "কম্বো অফার কার্ড"
+
+#: patterns/combo-offers.php:6
+msgctxt "Pattern description"
+msgid "Combo offer cards."
+msgstr "কম্বো অফার কার্ড।"
+
+#: patterns/combo-offers.php:18
+msgid "Combo offers"
+msgstr "কম্বো অফার"
+
+#: patterns/combo-offers.php:19
+msgid "Bundle and save more."
+msgstr "একসঙ্গে কিনে আরও সাশ্রয় করুন।"
+
+#: patterns/combo-offers.php:23
+msgid "Save ৳300"
+msgstr "সাশ্রয় ৳৩০০"
+
+#: patterns/combo-offers.php:23
+msgid "Family Combo"
+msgstr "ফ্যামিলি কম্বো"
+
+#: patterns/combo-offers.php:23
+msgid "Rice, oil, lentils and spices for the month."
+msgstr "মাসের চাল, তেল, ডাল ও মসলা।"
+
+#: patterns/combo-offers.php:23
+msgid "Order combo"
+msgstr "কম্বো অর্ডার করুন"
+
+#: patterns/combo-offers.php:23
+msgid "Save ৳450"
+msgstr "সাশ্রয় ৳৪৫০"
+
+#: patterns/combo-offers.php:23
+msgid "Eid Gift Combo"
+msgstr "ঈদ গিফট কম্বো"
+
+#: patterns/combo-offers.php:23
+msgid "Panjabi + attar + dates gift box."
+msgstr "পাঞ্জাবি + আতর + খেজুরের গিফট বক্স।"
+
+#: patterns/combo-offers.php:23
+msgid "Save ৳200"
+msgstr "সাশ্রয় ৳২০০"
+
+#: patterns/combo-offers.php:23
+msgid "Student Combo"
+msgstr "স্টুডেন্ট কম্বো"
+
+#: patterns/combo-offers.php:23
+msgid "Notebook, pen set and backpack."
+msgstr "নোটবুক, কলম সেট ও ব্যাকপ্যাক।"
+
+#: patterns/delivery-table.php:3
+msgctxt "Pattern title"
+msgid "Delivery Charge Table"
+msgstr "ডেলিভারি চার্জের টেবিল"
+
+#: patterns/delivery-table.php:6
+msgctxt "Pattern description"
+msgid "Delivery charge table."
+msgstr "ডেলিভারি চার্জের টেবিল।"
+
+#: patterns/delivery-table.php:18
+msgid "Delivery charges"
+msgstr "ডেলিভারি চার্জ"
+
+#: patterns/delivery-table.php:19
+msgid "Transparent pricing, no surprises."
+msgstr "স্বচ্ছ মূল্য, কোনো লুকানো খরচ নেই।"
+
+#: patterns/delivery-table.php:22
+msgid "Area"
+msgstr "এলাকা"
+
+#: patterns/delivery-table.php:22
+msgid "Charge"
+msgstr "চার্জ"
+
+#: patterns/delivery-table.php:22
+msgid "Time"
+msgstr "সময়"
+
+#: patterns/delivery-table.php:23
+msgid "Inside Dhaka"
+msgstr "ঢাকার ভিতরে"
+
+#: patterns/delivery-table.php:23
+msgid "24 hours"
+msgstr "২৪ ঘণ্টা"
+
+#: patterns/delivery-table.php:23
+msgid "Dhaka suburbs"
+msgstr "ঢাকার উপশহর"
+
+#: patterns/delivery-table.php:23
+msgid "24–48 hours"
+msgstr "২৪–৪৮ ঘণ্টা"
+
+#: patterns/delivery-table.php:23
+msgid "Outside Dhaka"
+msgstr "ঢাকার বাইরে"
+
+#: patterns/delivery-table.php:23
+msgid "48–72 hours"
+msgstr "৪৮–৭২ ঘণ্টা"
+
+#: patterns/delivery-table.php:24
+msgid "Orders over ৳2,000"
+msgstr "৳২,০০০-এর বেশি অর্ডারে"
+
+#: patterns/delivery-table.php:24
+msgid "Free"
+msgstr "ফ্রি"
+
+#: patterns/faq.php:3
+msgctxt "Pattern title"
+msgid "FAQ Accordion"
+msgstr "জিজ্ঞাসা অ্যাকর্ডিয়ন"
+
+#: patterns/faq.php:6
+msgctxt "Pattern description"
+msgid "Frequently asked questions accordion."
+msgstr "সাধারণ জিজ্ঞাসার অ্যাকর্ডিয়ন।"
+
+#: patterns/faq.php:18
+msgid "Frequently asked questions"
+msgstr "সাধারণ জিজ্ঞাসা"
+
+#: patterns/faq.php:21
+msgid "How do I pay?"
+msgstr "পেমেন্ট কীভাবে করব?"
+
+#: patterns/faq.php:21
+msgid "Cash on delivery, or bKash, Nagad and Rocket. Choose at checkout."
+msgstr "ক্যাশ অন ডেলিভারি, অথবা বিকাশ, নগদ ও রকেট। চেকআউটে বেছে নিন।"
+
+#: patterns/faq.php:21
+msgid "How long does delivery take?"
+msgstr "ডেলিভারিতে কত সময় লাগে?"
+
+#: patterns/faq.php:21
+msgid "Inside Dhaka within 24 hours; outside Dhaka 48–72 hours."
+msgstr "ঢাকার ভিতরে ২৪ ঘণ্টায়; ঢাকার বাইরে ৪৮–৭২ ঘণ্টায়।"
+
+#: patterns/faq.php:21
+msgid "Can I return a product?"
+msgstr "পণ্য ফেরত দিতে পারব কি?"
+
+#: patterns/faq.php:21
+msgid "Yes — damaged or wrong items can be returned within 7 days."
+msgstr "হ্যাঁ — ক্ষতিগ্রস্ত বা ভুল পণ্য ৭ দিনের মধ্যে ফেরত দেওয়া যাবে।"
+
+#: patterns/faq.php:21
+msgid "Do you deliver outside Dhaka?"
+msgstr "ঢাকার বাইরে ডেলিভারি দেন কি?"
+
+#: patterns/faq.php:21
+msgid "Yes, we deliver to all 64 districts through trusted couriers."
+msgstr "হ্যাঁ, বিশ্বস্ত কুরিয়ারের মাধ্যমে ৬৪ জেলাতেই ডেলিভারি দিই।"
+
+#: patterns/featured-products.php:3
+msgctxt "Pattern title"
+msgid "Featured Products"
+msgstr "ফিচার্ড পণ্য"
+
+#: patterns/featured-products.php:6
+msgctxt "Pattern description"
+msgid "Featured product grid with section heading."
+msgstr "সেকশন হেডিংসহ ফিচার্ড পণ্যের গ্রিড।"
+
+#: patterns/featured-products.php:18
+msgid "Featured products"
+msgstr "ফিচার্ড পণ্য"
+
+#: patterns/featured-products.php:19
+msgid "Hand-picked for you."
+msgstr "আপনার জন্য বাছাই করা।"
+
+#: patterns/flash-sale.php:3
+msgctxt "Pattern title"
+msgid "Flash Sale"
+msgstr "ফ্ল্যাশ সেল"
+
+#: patterns/flash-sale.php:6
+msgctxt "Pattern description"
+msgid "Flash sale banner with countdown boxes and sale products. Edit the countdown numbers in the Site Editor."
+msgstr "কাউন্টডাউন বক্স ও সেল পণ্যসহ ফ্ল্যাশ সেল ব্যানার। সাইট এডিটরে কাউন্টডাউনের সংখ্যা বদলান।"
+
+#: patterns/flash-sale.php:18
+msgid "Flash Sale — today only!"
+msgstr "ফ্ল্যাশ সেল — শুধু আজই!"
+
+#: patterns/flash-sale.php:19
+msgid "Extra 10% off with coupon code"
+msgstr "কুপন কোডে অতিরিক্ত ১০% ছাড়"
+
+#: patterns/flash-sale.php:19
+msgid "Ends tonight at 12:00 AM."
+msgstr "আজ রাত ১২টায় শেষ।"
+
+#: patterns/flash-sale.php:21
+msgid "Hours"
+msgstr "ঘণ্টা"
+
+#: patterns/flash-sale.php:21
+msgid "Minutes"
+msgstr "মিনিট"
+
+#: patterns/flash-sale.php:21
+msgid "Seconds"
+msgstr "সেকেন্ড"
+
+#: patterns/flash-sale.php:22
+msgid "Grab the deal"
+msgstr "অফারটি লুফে নিন"
+
+#: patterns/footer-4col.php:3
+msgctxt "Pattern title"
+msgid "Footer: 4 Columns"
+msgstr "ফুটার: ৪ কলাম"
+
+#: patterns/footer-4col.php:6
+msgctxt "Pattern description"
+msgid "Rich 4-column shop footer with contact info and payment badges."
+msgstr "যোগাযোগের তথ্য ও পেমেন্ট ব্যাজসহ সমৃদ্ধ ৪-কলাম শপ ফুটার।"
+
+#: patterns/footer-4col.php:18
+#: patterns/footer-minimal.php:16
+msgid "Quality products, honest prices, cash on delivery across Bangladesh."
+msgstr "মানসম্মত পণ্য, সৎ দাম, সারা বাংলাদেশে ক্যাশ অন ডেলিভারি।"
+
+#: patterns/footer-4col.php:19
+msgid "Your shop address, Dhaka, Bangladesh"
+msgstr "আপনার দোকানের ঠিকানা, ঢাকা, বাংলাদেশ"
+
+#: patterns/footer-4col.php:20
+#: patterns/footer-minimal.php:20
+#: patterns/payment-badges.php:21
+#: patterns/trust-badges.php:17
+msgid "Cash on Delivery"
+msgstr "ক্যাশ অন ডেলিভারি"
+
+#: patterns/footer-4col.php:22
+#: patterns/mobile-shop-bar.php:15
+msgid "Shop"
+msgstr "শপ"
+
+#: patterns/footer-4col.php:26
+msgid "Customer Care"
+msgstr "কাস্টমার কেয়ার"
+
+#: patterns/footer-4col.php:30
+msgid "Help & Info"
+msgstr "সাহায্য ও তথ্য"
+
+#: patterns/footer-4col.php:38
+#: patterns/footer-minimal.php:21
+msgid "Your Shop"
+msgstr "আপনার শপ"
+
+#: patterns/footer-4col.php:38
+msgid "All rights reserved."
+msgstr "সর্বস্বত্ব সংরক্ষিত।"
+
+#: patterns/footer-4col.php:39
+#: patterns/footer-minimal.php:21
+msgid "Powered by HaatBazar theme."
+msgstr "হাটবাজার থিম দ্বারা চালিত।"
+
+#: patterns/footer-minimal.php:3
+msgctxt "Pattern title"
+msgid "Footer: Minimal"
+msgstr "ফুটার: মিনিমাল"
+
+#: patterns/footer-minimal.php:6
+msgctxt "Pattern description"
+msgid "Minimal centered footer variant."
+msgstr "মিনিমাল সেন্টার্ড ফুটার ভ্যারিয়েন্ট।"
+
+#: patterns/header-centered.php:3
+msgctxt "Pattern title"
+msgid "Header: Centered Logo"
+msgstr "হেডার: সেন্টার্ড লোগো"
+
+#: patterns/header-centered.php:6
+msgctxt "Pattern description"
+msgid "Centered-logo header variant with navigation below. Swap with the default header in the Site Editor."
+msgstr "নিচে নেভিগেশনসহ সেন্টার্ড-লোগো হেডার ভ্যারিয়েন্ট। সাইট এডিটরে ডিফল্ট হেডারের বদলে ব্যবহার করুন।"
+
+#: patterns/header-centered.php:23
+#: patterns/header-search.php:23
+msgid "Account"
+msgstr "অ্যাকাউন্ট"
+
+#: patterns/header-search.php:3
+msgctxt "Pattern title"
+msgid "Header: Search Focused"
+msgstr "হেডার: সার্চ ফোকাসড"
+
+#: patterns/header-search.php:6
+msgctxt "Pattern description"
+msgid "Professional shop header: announcement bar, logo, prominent search, account and cart, category navigation."
+msgstr "প্রফেশনাল শপ হেডার: ঘোষণা বার, লোগো, বড় সার্চ, অ্যাকাউন্ট ও কার্ট, ক্যাটাগরি নেভিগেশন।"
+
+#: patterns/hero-offer.php:3
+msgctxt "Pattern title"
+msgid "Hero Offer Banner"
+msgstr "হিরো অফার ব্যানার"
+
+#: patterns/hero-offer.php:6
+msgctxt "Pattern description"
+msgid "Single hero offer banner."
+msgstr "একক হিরো অফার ব্যানার।"
+
+#: patterns/hero-offer.php:15
+#: patterns/hero-slider.php:15
+msgid "Eid Offer · Up to 40% OFF"
+msgstr "ঈদ অফার · সর্বোচ্চ ৪০% ছাড়"
+
+#: patterns/hero-offer.php:16
+#: patterns/hero-slider.php:16
+msgid "Your neighbourhood bazar, now online."
+msgstr "আপনার পাড়ার বাজার, এখন অনলাইনে।"
+
+#: patterns/hero-offer.php:17
+#: patterns/hero-slider.php:17
+msgid "Order today, pay cash on delivery. bKash, Nagad and Rocket accepted — delivery all over Bangladesh."
+msgstr "আজই অর্ডার করুন, ক্যাশ অন ডেলিভারিতে পেমেন্ট করুন। বিকাশ, নগদ ও রকেট চলবে — সারা বাংলাদেশে ডেলিভারি।"
+
+#: patterns/hero-offer.php:18
+#: patterns/hero-slider.php:18
+msgid "Shop now"
+msgstr "এখনই কিনুন"
+
+#: patterns/hero-offer.php:18
+#: patterns/hero-slider.php:18
+msgid "Order on WhatsApp"
+msgstr "WhatsApp-এ অর্ডার করুন"
+
+#: patterns/hero-slider.php:3
+msgctxt "Pattern title"
+msgid "Hero Slider Banners"
+msgstr "হিরো স্লাইডার ব্যানার"
+
+#: patterns/hero-slider.php:6
+msgctxt "Pattern description"
+msgid "Slider-style hero banners. Keep one slide, or add more and rotate offers by editing text."
+msgstr "স্লাইডার-স্টাইল হিরো ব্যানার। একটি স্লাইড রাখুন, অথবা আরও যোগ করে লেখা বদলে অফার ঘোরান।"
+
+#: patterns/mobile-shop-bar.php:3
+msgctxt "Pattern title"
+msgid "Mobile Shop Bar"
+msgstr "মোবাইল শপ বার"
+
+#: patterns/mobile-shop-bar.php:6
+msgctxt "Pattern description"
+msgid "Sticky mobile bottom bar: Home, Shop, Cart, WhatsApp."
+msgstr "স্টিকি মোবাইল বটম বার: হোম, শপ, কার্ট, WhatsApp।"
+
+#: patterns/mobile-shop-bar.php:15
+msgid "Home"
+msgstr "হোম"
+
+#: patterns/mobile-shop-bar.php:15
+msgid "Cart"
+msgstr "কার্ট"
+
+#: patterns/mobile-shop-bar.php:15
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+#: patterns/new-arrivals.php:3
+msgctxt "Pattern title"
+msgid "New Arrivals"
+msgstr "নতুন পণ্য"
+
+#: patterns/new-arrivals.php:6
+msgctxt "Pattern description"
+msgid "Newest product grid."
+msgstr "সবচেয়ে নতুন পণ্যের গ্রিড।"
+
+#: patterns/new-arrivals.php:18
+msgid "New arrivals"
+msgstr "নতুন পণ্য"
+
+#: patterns/new-arrivals.php:19
+msgid "Just landed in the shop."
+msgstr "শপে সদ্য এসেছে।"
+
+#: patterns/newsletter.php:3
+msgctxt "Pattern title"
+msgid "Newsletter Signup"
+msgstr "নিউজলেটার সাইনআপ"
+
+#: patterns/newsletter.php:6
+msgctxt "Pattern description"
+msgid "Newsletter signup section."
+msgstr "নিউজলেটার সাইনআপ সেকশন।"
+
+#: patterns/newsletter.php:15
+msgid "Get offers first"
+msgstr "অফার সবার আগে পান"
+
+#: patterns/newsletter.php:16
+msgid "Join our list for Eid offers, flash sales and new arrivals. No spam."
+msgstr "ঈদ অফার, ফ্ল্যাশ সেল ও নতুন পণ্যের খবর পেতে তালিকায় যোগ দিন। স্প্যাম নয়।"
+
+#: patterns/payment-badges.php:3
+msgctxt "Pattern title"
+msgid "Payment Method Badges"
+msgstr "পেমেন্ট পদ্ধতির ব্যাজ"
+
+#: patterns/payment-badges.php:6
+msgctxt "Pattern description"
+msgid "Accepted payment methods."
+msgstr "গৃহীত পেমেন্ট পদ্ধতি।"
+
+#: patterns/payment-badges.php:18
+msgid "We accept"
+msgstr "আমরা গ্রহণ করি"
+
+#: patterns/payment-badges.php:21
+msgid "bKash"
+msgstr "বিকাশ"
+
+#: patterns/payment-badges.php:21
+msgid "Send money / payment"
+msgstr "সেন্ড মানি / পেমেন্ট"
+
+#: patterns/payment-badges.php:21
+msgid "Nagad"
+msgstr "নগদ"
+
+#: patterns/payment-badges.php:21
+msgid "Rocket"
+msgstr "রকেট"
+
+#: patterns/payment-badges.php:21
+msgid "Pay at your door"
+msgstr "দরজায় পেমেন্ট করুন"
+
+#: patterns/testimonials.php:3
+msgctxt "Pattern title"
+msgid "Customer Testimonials"
+msgstr "ক্রেতাদের মতামত"
+
+#: patterns/testimonials.php:6
+msgctxt "Pattern description"
+msgid "Customer review cards. Replace with your real reviews."
+msgstr "ক্রেতা রিভিউ কার্ড। আপনার আসল রিভিউ বসান।"
+
+#: patterns/testimonials.php:18
+msgid "What customers say"
+msgstr "ক্রেতারা যা বলেন"
+
+#: patterns/testimonials.php:21
+msgid "Ordered in the morning, got it next day. Cash on delivery made it so easy."
+msgstr "সকালে অর্ডার করে পরদিনই পেয়ে গেছি। ক্যাশ অন ডেলিভারিতে খুব সহজ হয়েছে।"
+
+#: patterns/testimonials.php:21
+msgid "Fatema Rahman"
+msgstr "ফাতেমা রহমান"
+
+#: patterns/testimonials.php:21
+msgid "Faridpur"
+msgstr "ফরিদপুর"
+
+#: patterns/testimonials.php:21
+msgid "Product quality is exactly like the photo. Will order again."
+msgstr "পণ্যের মান ছবির মতোই। আবার অর্ডার করব।"
+
+#: patterns/testimonials.php:21
+msgid "Tanvir Hasan"
+msgstr "তানভীর হাসান"
+
+#: patterns/testimonials.php:21
+msgid "Dhaka"
+msgstr "ঢাকা"
+
+#: patterns/testimonials.php:21
+msgid "WhatsApp support replied in minutes and helped me choose the size."
+msgstr "WhatsApp সাপোর্ট মিনিটেই উত্তর দিয়ে সাইজ বাছতে সাহায্য করেছে।"
+
+#: patterns/testimonials.php:21
+msgid "Sharmin Akter"
+msgstr "শারমিন আক্তার"
+
+#: patterns/testimonials.php:21
+msgid "Chattogram"
+msgstr "চট্টগ্রাম"
+
+#: patterns/trust-badges.php:3
+msgctxt "Pattern title"
+msgid "Trust Badges"
+msgstr "ট্রাস্ট ব্যাজ"
+
+#: patterns/trust-badges.php:6
+msgctxt "Pattern description"
+msgid "COD, mobile banking, delivery and returns trust strip."
+msgstr "ক্যাশ অন ডেলিভারি, মোবাইল ব্যাংকিং, ডেলিভারি ও রিটার্নের ট্রাস্ট স্ট্রিপ।"
+
+#: patterns/trust-badges.php:17
+msgid "Pay when your parcel arrives"
+msgstr "পার্সেল পৌঁছালে পেমেন্ট করুন"
+
+#: patterns/trust-badges.php:17
+msgid "bKash · Nagad · Rocket"
+msgstr "বিকাশ · নগদ · রকেট"
+
+#: patterns/trust-badges.php:17
+msgid "Easy mobile banking payment"
+msgstr "সহজ মোবাইল ব্যাংকিং পেমেন্ট"
+
+#: patterns/trust-badges.php:17
+msgid "Fast Delivery"
+msgstr "দ্রুত ডেলিভারি"
+
+#: patterns/trust-badges.php:17
+msgid "Dhaka 24h · Outside 48–72h"
+msgstr "ঢাকা ২৪ ঘণ্টা · বাইরে ৪৮–৭২ ঘণ্টা"
+
+#: patterns/trust-badges.php:17
+msgid "Easy Returns"
+msgstr "সহজ রিটার্ন"
+
+#: patterns/trust-badges.php:17
+msgid "7-day return for damaged items"
+msgstr "ক্ষতিগ্রস্ত পণ্যে ৭ দিনের রিটার্ন"
+
+#: patterns/whatsapp-cta.php:3
+msgctxt "Pattern title"
+msgid "WhatsApp Order CTA"
+msgstr "WhatsApp অর্ডার CTA"
+
+#: patterns/whatsapp-cta.php:6
+msgctxt "Pattern description"
+msgid "WhatsApp ordering call to action."
+msgstr "WhatsApp অর্ডারের কল টু অ্যাকশন।"
+
+#: patterns/whatsapp-cta.php:15
+msgid "Prefer ordering on WhatsApp?"
+msgstr "WhatsApp-এ অর্ডার করতে চান?"
+
+#: patterns/whatsapp-cta.php:16
+msgid "Send us the product name or screenshot — we reply within minutes, 9am to 9pm every day."
+msgstr "পণ্যের নাম বা স্ক্রিনশট পাঠান — প্রতিদিন সকাল ৯টা থেকে রাত ৯টা পর্যন্ত মিনিটেই উত্তর দিই।"
+
+#: patterns/whatsapp-cta.php:17
+msgid "Chat on WhatsApp"
+msgstr "WhatsApp-এ চ্যাট করুন"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Bazar Green"
+msgstr "বাজার সবুজ"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Amber"
+msgstr "অ্যাম্বার"
+
+#: theme.json
+#: styles/charcoal-orange.json
+#: styles/navy-premium.json
+#: styles/rose-pink.json
+#: styles/royal-purple.json
+#: styles/warm-terracotta.json
+msgctxt "Color name"
+msgid "Deep Ink"
+msgstr "গাঢ় কালি"
+
+#: theme.json
+#: styles/charcoal-orange.json
+#: styles/navy-premium.json
+#: styles/rose-pink.json
+#: styles/royal-purple.json
+#: styles/warm-terracotta.json
+msgctxt "Color name"
+msgid "Muted"
+msgstr "মিউটেড"
+
+#: theme.json
+#: styles/charcoal-orange.json
+#: styles/navy-premium.json
+#: styles/rose-pink.json
+#: styles/royal-purple.json
+#: styles/warm-terracotta.json
+msgctxt "Color name"
+msgid "Surface"
+msgstr "সারফেস"
+
+#: theme.json
+#: styles/charcoal-orange.json
+#: styles/navy-premium.json
+#: styles/rose-pink.json
+#: styles/royal-purple.json
+#: styles/warm-terracotta.json
+msgctxt "Color name"
+msgid "Border"
+msgstr "বর্ডার"
+
+#: theme.json
+#: styles/charcoal-orange.json
+#: styles/navy-premium.json
+#: styles/rose-pink.json
+#: styles/royal-purple.json
+#: styles/warm-terracotta.json
+msgctxt "Color name"
+msgid "White"
+msgstr "সাদা"
+
+#: theme.json
+#: styles/charcoal-orange.json
+#: styles/navy-premium.json
+#: styles/rose-pink.json
+#: styles/royal-purple.json
+#: styles/warm-terracotta.json
+msgctxt "Color name"
+msgid "Primary Dark"
+msgstr "প্রাইমারি গাঢ়"
+
+#: theme.json
+#: styles/charcoal-orange.json
+#: styles/navy-premium.json
+#: styles/rose-pink.json
+#: styles/royal-purple.json
+#: styles/warm-terracotta.json
+msgctxt "Color name"
+msgid "Sale Red"
+msgstr "সেল লাল"
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Hero Green"
+msgstr "হিরো সবুজ"
+
+#: theme.json
+#: styles/charcoal-orange.json
+#: styles/navy-premium.json
+#: styles/rose-pink.json
+#: styles/royal-purple.json
+#: styles/warm-terracotta.json
+msgctxt "Gradient name"
+msgid "Offer Amber"
+msgstr "অফার অ্যাম্বার"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Body"
+msgstr "বডি"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Bangla"
+msgstr "বাংলা"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Heading"
+msgstr "হেডিং"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "System"
+msgstr "সিস্টেম"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr "ছোট"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr "মাঝারি"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr "বড়"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra Large"
+msgstr "অতিরিক্ত বড়"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Huge"
+msgstr "বিশাল"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "2"
+msgstr "২"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "3"
+msgstr "৩"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "4"
+msgstr "৪"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "5"
+msgstr "৫"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "6"
+msgstr "৬"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "7"
+msgstr "৭"
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Card"
+msgstr "কার্ড"
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Card Hover"
+msgstr "কার্ড হোভার"
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Header"
+msgstr "হেডার"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr "হেডার"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr "ফুটার"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Mobile Shop Bar"
+msgstr "মোবাইল শপ বার"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Cart"
+msgstr "কার্ট"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Checkout"
+msgstr "চেকআউট"
+
+#: styles/charcoal-orange.json
+msgctxt "Style variation name"
+msgid "Charcoal Orange"
+msgstr "চারকোল কমলা"
+
+#: styles/charcoal-orange.json
+#: styles/navy-premium.json
+#: styles/rose-pink.json
+#: styles/royal-purple.json
+#: styles/warm-terracotta.json
+msgctxt "Color name"
+msgid "Primary"
+msgstr "প্রাইমারি"
+
+#: styles/charcoal-orange.json
+#: styles/navy-premium.json
+#: styles/rose-pink.json
+#: styles/royal-purple.json
+#: styles/warm-terracotta.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr "অ্যাকসেন্ট"
+
+#: styles/charcoal-orange.json
+#: styles/navy-premium.json
+#: styles/rose-pink.json
+#: styles/royal-purple.json
+#: styles/warm-terracotta.json
+msgctxt "Gradient name"
+msgid "Hero"
+msgstr "হিরো"
+
+#: styles/navy-premium.json
+msgctxt "Style variation name"
+msgid "Navy Premium"
+msgstr "নেভি প্রিমিয়াম"
+
+#: styles/rose-pink.json
+msgctxt "Style variation name"
+msgid "Rose Pink"
+msgstr "রোজ পিংক"
+
+#: styles/royal-purple.json
+msgctxt "Style variation name"
+msgid "Royal Purple"
+msgstr "রয়্যাল পার্পল"
+
+#: styles/warm-terracotta.json
+msgctxt "Style variation name"
+msgid "Warm Terracotta"
+msgstr "ওয়ার্ম টেরাকোটা"
+
+msgid "Best price I found online, and the product is original. Highly recommended."
+msgstr "অনলাইনে সবচেয়ে ভালো দাম পেয়েছি, আর পণ্যটা অরিজিনাল। অবশ্যই সুপারিশ করব।"
+
+msgid "Delivery charge was fair and packaging was very good."
+msgstr "ডেলিভারি চার্জ ঠিকঠাক ছিল আর প্যাকেজিং ছিল খুব ভালো।"
+
+msgid "Ariful Islam"
+msgstr "আরিফুল ইসলাম"
+
+msgid "Khulna"
+msgstr "খুলনা"
+
+msgid "Nusrat Jahan"
+msgstr "নুসরাত জাহান"
+
+msgid "Sylhet"
+msgstr "সিলেট"
+
+msgid "Menu"
+msgstr "মেনু"
+
+msgid "Offer"
+msgstr "অফার"
+
+msgid "Wishlist"
+msgstr "উইশলিস্ট"
+
+msgid "Free Delivery · Orders over ৳2,000"
+msgstr "ফ্রি ডেলিভারি · ৳২,০০০-এর বেশি অর্ডারে"
+
+msgid "Fresh groceries at your door."
+msgstr "তাজা বাজার আপনার দরজায়।"
+
+msgid "Daily essentials, rice, oil and more — order before 9pm for next-day delivery."
+msgstr "নিত্যপ্রয়োজনীয় পণ্য, চাল, তেল আরও অনেক কিছু — রাত ৯টার আগে অর্ডার করলে পরদিন ডেলিভারি।"
+
+msgid "New Arrivals · Every Week"
+msgstr "নতুন পণ্য · প্রতি সপ্তাহে"
+
+msgid "Fashion and gadgets you will love."
+msgstr "আপনার পছন্দের ফ্যাশন ও গ্যাজেট।"
+
+msgid "New products added weekly with cash on delivery all over Bangladesh."
+msgstr "প্রতি সপ্তাহে নতুন পণ্য, সারা বাংলাদেশে ক্যাশ অন ডেলিভারি।"
+
+#: patterns/best-sellers.php patterns/featured-products.php patterns/flash-sale.php patterns/new-arrivals.php
+msgid "Add to wishlist"
+msgstr "উইশলিস্টে যোগ করুন"
+
+msgid "bKash payment logo"
+msgstr "বিকাশ পেমেন্ট লোগো"
+
+msgid "Nagad payment logo"
+msgstr "নগদ পেমেন্ট লোগো"
+
+msgid "Rocket payment logo"
+msgstr "রকেট পেমেন্ট লোগো"
+
+msgid "Cash on Delivery payment logo"
+msgstr "ক্যাশ অন ডেলিভারি পেমেন্ট লোগো"
+
+msgid "Brand Seven"
+msgstr "ব্র্যান্ড সেভেন"
+
+msgid "Brand Eight"
+msgstr "ব্র্যান্ড এইট"
+
+msgid "Brand Nine"
+msgstr "ব্র্যান্ড নাইন"
+
+msgid "Brand Ten"
+msgstr "ব্র্যান্ড টেন"
+
+msgid "Easy to order on my phone, and they called to confirm before delivery."
+msgstr "ফোনে অর্ডার করা সহজ, ডেলিভারির আগে কল করে নিশ্চিত করেছে।"
+
+msgid "Kamrul Hasan"
+msgstr "কামরুল হাসান"
+
+msgid "Rajshahi"
+msgstr "রাজশাহী"
+
+msgid "Previous"
+msgstr "আগের"
+
+msgid "Next"
+msgstr "পরের"
+
+msgid "Showing %d products"
+msgstr "%dটি পণ্য দেখানো হচ্ছে"
+
+msgid "Showing 1 product"
+msgstr "১টি পণ্য দেখানো হচ্ছে"
+
+msgid "%d reviews"
+msgstr "%dটি রিভিউ"
+
+msgid "All Categories"
+msgstr "সব ক্যাটাগরি"
+
+msgid "Back to Home"
+msgstr "হোমে ফিরুন"
+
+msgid "Shop Now"
+msgstr "কেনাকাটা করুন"
+
+msgid "Popular categories:"
+msgstr "জনপ্রিয় ক্যাটাগরি:"
+
+msgid "দুঃখিত, পেজটি খুঁজে পাওয়া যায়নি।"
+msgstr "দুঃখিত, পেজটি খুঁজে পাওয়া যায়নি।"
+
+msgid "Save %s"
+msgstr "সাশ্রয় %s"
+
+msgid "Up to 40% off today"
+msgstr "আজই ৪০% পর্যন্ত ছাড়"
+
+msgid "Fresh stock every week"
+msgstr "প্রতি সপ্তাহে নতুন স্টক"
+
+#: functions.php
+msgid "Categories"
+msgstr "ক্যাটাগরি"
+
+#: functions.php
+msgid "Buy Now"
+msgstr "এখনই কিনুন"
+
+#: patterns/category-nav.php
+msgid "Login / Account"
+msgstr "লগইন / অ্যাকাউন্ট"
+
+#: patterns/category-nav.php
+msgid "Contact us"
+msgstr "যোগাযোগ করুন"
+
+msgid "Search"
+msgstr "খুঁজুন"
+
+msgid "Search for products, brands and more…"
+msgstr "পণ্য, ব্র্যান্ড আরও অনেক কিছু খুঁজুন…"
+
+msgid "Search for products…"
+msgstr "পণ্য খুঁজুন…"
+
+msgid "Your wishlist is empty. Tap the heart on any product to save it here."
+msgstr "আপনার উইশলিস্ট খালি। যেকোনো পণ্যের হার্টে ট্যাপ করে এখানে সেভ করুন।"
+
+msgid "Continue shopping"
+msgstr "কেনাকাটা চালিয়ে যান"
+
+msgid "Remove"
+msgstr "সরিয়ে ফেলুন"
+
+msgid "Loading…"
+msgstr "লোড হচ্ছে…"
+
+msgid "Select options"
+msgstr "অপশন বেছে নিন"

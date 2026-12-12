@@ -1,0 +1,1225 @@
+# Copyright (C) 2026 Md. Rabby Islam
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-12T10:45:18+00:00\n"
+"Project-Id-Version: HaatBazar 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/haatbazar\n"
+"X-Domain: haatbazar\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Theme Name of the theme
+#: style.css:2
+msgid "HaatBazar"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css:3
+msgid "https://smrabby.com/haatbazar/"
+msgstr ""
+
+#. Description of the theme
+#: style.css:6
+msgid "HaatBazar is a free, fast Gutenberg block theme for single-vendor WooCommerce shops. Built mobile-first for Bangladeshi and South Asian sellers: professional storefront with announcement bar, search header and category navigation, cash-on-delivery and mobile-banking friendly design, WhatsApp ordering patterns, Bangla typography (Hind Siliguri) bundled, BDT-friendly prices, sticky mobile shop bar, product patterns, flash-sale and trust-badge sections. Everything is customizable in the Site Editor: header and footer variants, section patterns, five style variations, fonts and colours. No page builder needed."
+msgstr ""
+
+#. Author of the theme
+#: style.css:4
+msgid "Md. Rabby Islam"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css:5
+msgid "https://smrabby.com"
+msgstr ""
+
+#: functions.php:72
+msgid "HaatBazar Shop"
+msgstr ""
+
+#: functions.php:76
+msgid "HaatBazar Sections"
+msgstr ""
+
+#: patterns/announcement-bar.php:3
+msgctxt "Pattern title"
+msgid "Announcement Bar"
+msgstr ""
+
+#: patterns/announcement-bar.php:6
+msgctxt "Pattern description"
+msgid "Top announcement bar with offer text and hotline. Edit the text in the Site Editor."
+msgstr ""
+
+#: patterns/announcement-bar.php:17
+msgid "Free delivery on orders over ৳2,000"
+msgstr ""
+
+#: patterns/announcement-bar.php:17
+msgid "Cash on Delivery available"
+msgstr ""
+
+#: patterns/announcement-bar.php:18
+msgid "Hotline"
+msgstr ""
+
+#: patterns/best-sellers.php:3
+msgctxt "Pattern title"
+msgid "Best Sellers"
+msgstr ""
+
+#: patterns/best-sellers.php:6
+msgctxt "Pattern description"
+msgid "Best selling product grid."
+msgstr ""
+
+#: patterns/best-sellers.php:18
+msgid "Best sellers"
+msgstr ""
+
+#: patterns/best-sellers.php:19
+msgid "What everyone is buying this week."
+msgstr ""
+
+#: patterns/best-sellers.php:21
+#: patterns/brand-strip.php:20
+#: patterns/category-circles.php:21
+#: patterns/category-tiles.php:21
+#: patterns/combo-offers.php:21
+#: patterns/featured-products.php:21
+#: patterns/new-arrivals.php:21
+#: patterns/testimonials.php:20
+msgid "View all"
+msgstr ""
+
+#: patterns/best-sellers.php:26
+#: patterns/featured-products.php:26
+#: patterns/flash-sale.php:32
+#: patterns/new-arrivals.php:26
+msgid "Add to wishlist"
+msgstr ""
+
+#: patterns/best-sellers.php:33
+#: patterns/featured-products.php:33
+#: patterns/flash-sale.php:39
+#: patterns/new-arrivals.php:33
+msgid "Add products in WooCommerce to show them here."
+msgstr ""
+
+#: patterns/brand-strip.php:3
+msgctxt "Pattern title"
+msgid "Brand Strip"
+msgstr ""
+
+#: patterns/brand-strip.php:6
+msgctxt "Pattern description"
+msgid "Brand logos in a swipeable carousel. Click any logo image to replace it with your own PNG, JPEG or WebP upload."
+msgstr ""
+
+#: patterns/brand-strip.php:18
+msgid "Popular brands"
+msgstr ""
+
+#: patterns/brand-strip.php:23
+msgid "Brand One"
+msgstr ""
+
+#: patterns/brand-strip.php:23
+msgid "Brand Two"
+msgstr ""
+
+#: patterns/brand-strip.php:23
+msgid "Brand Three"
+msgstr ""
+
+#: patterns/brand-strip.php:23
+msgid "Brand Four"
+msgstr ""
+
+#: patterns/brand-strip.php:23
+msgid "Brand Five"
+msgstr ""
+
+#: patterns/brand-strip.php:23
+msgid "Brand Six"
+msgstr ""
+
+#: patterns/category-circles.php:3
+msgctxt "Pattern title"
+msgid "Category Circles"
+msgstr ""
+
+#: patterns/category-circles.php:6
+msgctxt "Pattern description"
+msgid "Round category shortcuts in a swipeable carousel. Click any icon image to replace it with your own PNG, JPEG or WebP upload."
+msgstr ""
+
+#: patterns/category-circles.php:18
+#: patterns/category-tiles.php:18
+msgid "Shop by category"
+msgstr ""
+
+#: patterns/category-circles.php:19
+#: patterns/category-tiles.php:19
+msgid "Find what you need, fast."
+msgstr ""
+
+#: patterns/category-circles.php:24
+#: patterns/category-tiles.php:23
+msgid "Fashion"
+msgstr ""
+
+#: patterns/category-circles.php:24
+#: patterns/category-tiles.php:23
+msgid "Gadgets"
+msgstr ""
+
+#: patterns/category-circles.php:24
+#: patterns/category-tiles.php:23
+msgid "Home & Living"
+msgstr ""
+
+#: patterns/category-circles.php:24
+#: patterns/category-tiles.php:23
+msgid "Beauty & Care"
+msgstr ""
+
+#: patterns/category-circles.php:24
+msgid "Baby & Kids"
+msgstr ""
+
+#: patterns/category-circles.php:24
+msgid "Grocery"
+msgstr ""
+
+#: patterns/category-tiles.php:3
+msgctxt "Pattern title"
+msgid "Category Tiles"
+msgstr ""
+
+#: patterns/category-tiles.php:6
+msgctxt "Pattern description"
+msgid "Category tile cards."
+msgstr ""
+
+#: patterns/category-tiles.php:23
+msgid "Panjabi, saree, t-shirt"
+msgstr ""
+
+#: patterns/category-tiles.php:23
+msgid "Phone accessories"
+msgstr ""
+
+#: patterns/category-tiles.php:23
+msgid "Kitchen and decor"
+msgstr ""
+
+#: patterns/category-tiles.php:23
+msgid "Skincare essentials"
+msgstr ""
+
+#: patterns/combo-offers.php:3
+msgctxt "Pattern title"
+msgid "Combo Offer Cards"
+msgstr ""
+
+#: patterns/combo-offers.php:6
+msgctxt "Pattern description"
+msgid "Combo offer cards."
+msgstr ""
+
+#: patterns/combo-offers.php:18
+msgid "Combo offers"
+msgstr ""
+
+#: patterns/combo-offers.php:19
+msgid "Bundle and save more."
+msgstr ""
+
+#: patterns/combo-offers.php:23
+msgid "Save ৳300"
+msgstr ""
+
+#: patterns/combo-offers.php:23
+msgid "Family Combo"
+msgstr ""
+
+#: patterns/combo-offers.php:23
+msgid "Rice, oil, lentils and spices for the month."
+msgstr ""
+
+#: patterns/combo-offers.php:23
+msgid "Order combo"
+msgstr ""
+
+#: patterns/combo-offers.php:23
+msgid "Save ৳450"
+msgstr ""
+
+#: patterns/combo-offers.php:23
+msgid "Eid Gift Combo"
+msgstr ""
+
+#: patterns/combo-offers.php:23
+msgid "Panjabi + attar + dates gift box."
+msgstr ""
+
+#: patterns/combo-offers.php:23
+msgid "Save ৳200"
+msgstr ""
+
+#: patterns/combo-offers.php:23
+msgid "Student Combo"
+msgstr ""
+
+#: patterns/combo-offers.php:23
+msgid "Notebook, pen set and backpack."
+msgstr ""
+
+#: patterns/delivery-table.php:3
+msgctxt "Pattern title"
+msgid "Delivery Charge Table"
+msgstr ""
+
+#: patterns/delivery-table.php:6
+msgctxt "Pattern description"
+msgid "Delivery charge table."
+msgstr ""
+
+#: patterns/delivery-table.php:18
+msgid "Delivery charges"
+msgstr ""
+
+#: patterns/delivery-table.php:19
+msgid "Transparent pricing, no surprises."
+msgstr ""
+
+#: patterns/delivery-table.php:22
+msgid "Area"
+msgstr ""
+
+#: patterns/delivery-table.php:22
+msgid "Charge"
+msgstr ""
+
+#: patterns/delivery-table.php:22
+msgid "Time"
+msgstr ""
+
+#: patterns/delivery-table.php:23
+msgid "Inside Dhaka"
+msgstr ""
+
+#: patterns/delivery-table.php:23
+msgid "24 hours"
+msgstr ""
+
+#: patterns/delivery-table.php:23
+msgid "Dhaka suburbs"
+msgstr ""
+
+#: patterns/delivery-table.php:23
+msgid "24–48 hours"
+msgstr ""
+
+#: patterns/delivery-table.php:23
+msgid "Outside Dhaka"
+msgstr ""
+
+#: patterns/delivery-table.php:23
+msgid "48–72 hours"
+msgstr ""
+
+#: patterns/delivery-table.php:24
+msgid "Orders over ৳2,000"
+msgstr ""
+
+#: patterns/delivery-table.php:24
+msgid "Free"
+msgstr ""
+
+#: patterns/faq.php:3
+msgctxt "Pattern title"
+msgid "FAQ Accordion"
+msgstr ""
+
+#: patterns/faq.php:6
+msgctxt "Pattern description"
+msgid "Frequently asked questions accordion."
+msgstr ""
+
+#: patterns/faq.php:18
+msgid "Frequently asked questions"
+msgstr ""
+
+#: patterns/faq.php:21
+msgid "How do I pay?"
+msgstr ""
+
+#: patterns/faq.php:21
+msgid "Cash on delivery, or bKash, Nagad and Rocket. Choose at checkout."
+msgstr ""
+
+#: patterns/faq.php:21
+msgid "How long does delivery take?"
+msgstr ""
+
+#: patterns/faq.php:21
+msgid "Inside Dhaka within 24 hours; outside Dhaka 48–72 hours."
+msgstr ""
+
+#: patterns/faq.php:21
+msgid "Can I return a product?"
+msgstr ""
+
+#: patterns/faq.php:21
+msgid "Yes — damaged or wrong items can be returned within 7 days."
+msgstr ""
+
+#: patterns/faq.php:21
+msgid "Do you deliver outside Dhaka?"
+msgstr ""
+
+#: patterns/faq.php:21
+msgid "Yes, we deliver to all 64 districts through trusted couriers."
+msgstr ""
+
+#: patterns/featured-products.php:3
+msgctxt "Pattern title"
+msgid "Featured Products"
+msgstr ""
+
+#: patterns/featured-products.php:6
+msgctxt "Pattern description"
+msgid "Featured product grid with section heading."
+msgstr ""
+
+#: patterns/featured-products.php:18
+msgid "Featured products"
+msgstr ""
+
+#: patterns/featured-products.php:19
+msgid "Hand-picked for you."
+msgstr ""
+
+#: patterns/flash-sale.php:3
+msgctxt "Pattern title"
+msgid "Flash Sale"
+msgstr ""
+
+#: patterns/flash-sale.php:6
+msgctxt "Pattern description"
+msgid "Flash sale banner with countdown boxes and sale products. Edit the countdown numbers in the Site Editor."
+msgstr ""
+
+#: patterns/flash-sale.php:18
+msgid "Flash Sale — today only!"
+msgstr ""
+
+#: patterns/flash-sale.php:19
+msgid "Extra 10% off with coupon code"
+msgstr ""
+
+#: patterns/flash-sale.php:19
+msgid "Ends tonight at 12:00 AM."
+msgstr ""
+
+#: patterns/flash-sale.php:21
+msgid "Hours"
+msgstr ""
+
+#: patterns/flash-sale.php:21
+msgid "Minutes"
+msgstr ""
+
+#: patterns/flash-sale.php:21
+msgid "Seconds"
+msgstr ""
+
+#: patterns/flash-sale.php:22
+msgid "Grab the deal"
+msgstr ""
+
+#: patterns/footer-4col.php:3
+msgctxt "Pattern title"
+msgid "Footer: 4 Columns"
+msgstr ""
+
+#: patterns/footer-4col.php:6
+msgctxt "Pattern description"
+msgid "Rich 4-column shop footer with contact info and payment badges."
+msgstr ""
+
+#: patterns/footer-4col.php:18
+#: patterns/footer-minimal.php:16
+msgid "Quality products, honest prices, cash on delivery across Bangladesh."
+msgstr ""
+
+#: patterns/footer-4col.php:19
+msgid "Your shop address, Dhaka, Bangladesh"
+msgstr ""
+
+#: patterns/footer-4col.php:20
+#: patterns/footer-minimal.php:20
+#: patterns/payment-badges.php:21
+#: patterns/trust-badges.php:17
+msgid "Cash on Delivery"
+msgstr ""
+
+#: patterns/footer-4col.php:22
+msgid "Shop"
+msgstr ""
+
+#: patterns/footer-4col.php:26
+msgid "Customer Care"
+msgstr ""
+
+#: patterns/footer-4col.php:30
+msgid "Help & Info"
+msgstr ""
+
+#: patterns/footer-4col.php:38
+#: patterns/footer-minimal.php:21
+msgid "Your Shop"
+msgstr ""
+
+#: patterns/footer-4col.php:38
+msgid "All rights reserved."
+msgstr ""
+
+#: patterns/footer-4col.php:39
+#: patterns/footer-minimal.php:21
+msgid "Powered by HaatBazar theme."
+msgstr ""
+
+#: patterns/footer-minimal.php:3
+msgctxt "Pattern title"
+msgid "Footer: Minimal"
+msgstr ""
+
+#: patterns/footer-minimal.php:6
+msgctxt "Pattern description"
+msgid "Minimal centered footer variant."
+msgstr ""
+
+#: patterns/header-centered.php:3
+msgctxt "Pattern title"
+msgid "Header: Centered Logo"
+msgstr ""
+
+#: patterns/header-centered.php:6
+msgctxt "Pattern description"
+msgid "Centered-logo header variant with navigation below. Swap with the default header in the Site Editor."
+msgstr ""
+
+#: patterns/header-centered.php:23
+#: patterns/header-search.php:23
+msgid "Account"
+msgstr ""
+
+#: patterns/header-search.php:3
+msgctxt "Pattern title"
+msgid "Header: Search Focused"
+msgstr ""
+
+#: patterns/header-search.php:6
+msgctxt "Pattern description"
+msgid "Professional shop header: announcement bar, logo, prominent search, account and cart, category navigation."
+msgstr ""
+
+#: patterns/hero-offer.php:3
+msgctxt "Pattern title"
+msgid "Hero Offer Banner"
+msgstr ""
+
+#: patterns/hero-offer.php:6
+msgctxt "Pattern description"
+msgid "Single hero offer banner."
+msgstr ""
+
+#: patterns/hero-offer.php:15
+#: patterns/hero-slider.php:15
+msgid "Eid Offer · Up to 40% OFF"
+msgstr ""
+
+#: patterns/hero-offer.php:16
+#: patterns/hero-slider.php:15
+msgid "Your neighbourhood bazar, now online."
+msgstr ""
+
+#: patterns/hero-offer.php:17
+#: patterns/hero-slider.php:15
+msgid "Order today, pay cash on delivery. bKash, Nagad and Rocket accepted — delivery all over Bangladesh."
+msgstr ""
+
+#: patterns/hero-offer.php:18
+#: patterns/hero-slider.php:15
+#: patterns/hero-slider.php:16
+#: patterns/hero-slider.php:17
+msgid "Shop now"
+msgstr ""
+
+#: patterns/hero-offer.php:18
+#: patterns/hero-slider.php:15
+#: patterns/hero-slider.php:16
+#: patterns/hero-slider.php:17
+msgid "Order on WhatsApp"
+msgstr ""
+
+#: patterns/hero-slider.php:3
+msgctxt "Pattern title"
+msgid "Hero Slider Banners"
+msgstr ""
+
+#: patterns/hero-slider.php:6
+msgctxt "Pattern description"
+msgid "Swipeable hero slider (scroll-snap carousel). Edit each slide text, add or remove slides in the Site Editor."
+msgstr ""
+
+#: patterns/hero-slider.php:16
+msgid "Free Delivery · Orders over ৳2,000"
+msgstr ""
+
+#: patterns/hero-slider.php:16
+msgid "Fresh groceries at your door."
+msgstr ""
+
+#: patterns/hero-slider.php:16
+msgid "Daily essentials, rice, oil and more — order before 9pm for next-day delivery."
+msgstr ""
+
+#: patterns/hero-slider.php:17
+msgid "New Arrivals · Every Week"
+msgstr ""
+
+#: patterns/hero-slider.php:17
+msgid "Fashion and gadgets you will love."
+msgstr ""
+
+#: patterns/hero-slider.php:17
+msgid "New products added weekly with cash on delivery all over Bangladesh."
+msgstr ""
+
+#: patterns/language-switcher.php:3
+msgctxt "Pattern title"
+msgid "Language Switcher"
+msgstr ""
+
+#: patterns/language-switcher.php:6
+msgctxt "Pattern description"
+msgid "Bangla / English switcher pill. Edit the links to your language URLs (works with Polylang, WPML or TranslatePress). The theme ships bn_BD translation files, so theme strings switch with the site language."
+msgstr ""
+
+#: patterns/mobile-shop-bar.php:3
+msgctxt "Pattern title"
+msgid "Mobile Shop Bar"
+msgstr ""
+
+#: patterns/mobile-shop-bar.php:6
+msgctxt "Pattern description"
+msgid "Mobile bottom dock: Menu, Offer, raised Home button, Cart with count badge, Wishlist. Icons are image blocks — click Replace to upload your own PNG, JPEG or WebP. Edit links in the Site Editor."
+msgstr ""
+
+#: patterns/mobile-shop-bar.php:15
+msgid "Menu"
+msgstr ""
+
+#: patterns/mobile-shop-bar.php:16
+msgid "Offer"
+msgstr ""
+
+#: patterns/mobile-shop-bar.php:17
+msgid "Home"
+msgstr ""
+
+#: patterns/mobile-shop-bar.php:18
+msgid "Cart"
+msgstr ""
+
+#: patterns/mobile-shop-bar.php:19
+msgid "Wishlist"
+msgstr ""
+
+#: patterns/new-arrivals.php:3
+msgctxt "Pattern title"
+msgid "New Arrivals"
+msgstr ""
+
+#: patterns/new-arrivals.php:6
+msgctxt "Pattern description"
+msgid "Newest product grid."
+msgstr ""
+
+#: patterns/new-arrivals.php:18
+msgid "New arrivals"
+msgstr ""
+
+#: patterns/new-arrivals.php:19
+msgid "Just landed in the shop."
+msgstr ""
+
+#: patterns/newsletter.php:3
+msgctxt "Pattern title"
+msgid "Newsletter Signup"
+msgstr ""
+
+#: patterns/newsletter.php:6
+msgctxt "Pattern description"
+msgid "Newsletter signup section."
+msgstr ""
+
+#: patterns/newsletter.php:15
+msgid "Get offers first"
+msgstr ""
+
+#: patterns/newsletter.php:16
+msgid "Join our list for Eid offers, flash sales and new arrivals. No spam."
+msgstr ""
+
+#: patterns/payment-badges.php:3
+msgctxt "Pattern title"
+msgid "Payment Method Badges"
+msgstr ""
+
+#: patterns/payment-badges.php:6
+msgctxt "Pattern description"
+msgid "Accepted payment methods."
+msgstr ""
+
+#: patterns/payment-badges.php:18
+msgid "We accept"
+msgstr ""
+
+#: patterns/payment-badges.php:21
+msgid "bKash"
+msgstr ""
+
+#: patterns/payment-badges.php:21
+msgid "Send money / payment"
+msgstr ""
+
+#: patterns/payment-badges.php:21
+msgid "Nagad"
+msgstr ""
+
+#: patterns/payment-badges.php:21
+msgid "Rocket"
+msgstr ""
+
+#: patterns/payment-badges.php:21
+msgid "Pay at your door"
+msgstr ""
+
+#: patterns/testimonials.php:3
+msgctxt "Pattern title"
+msgid "Customer Testimonials"
+msgstr ""
+
+#: patterns/testimonials.php:6
+msgctxt "Pattern description"
+msgid "Customer review cards in a swipeable carousel. Replace text and avatar images with your real reviews."
+msgstr ""
+
+#: patterns/testimonials.php:18
+msgid "What customers say"
+msgstr ""
+
+#: patterns/testimonials.php:23
+msgid "Ordered in the morning, got it next day. Cash on delivery made it so easy."
+msgstr ""
+
+#: patterns/testimonials.php:23
+msgid "Fatema Rahman"
+msgstr ""
+
+#: patterns/testimonials.php:23
+msgid "Faridpur"
+msgstr ""
+
+#: patterns/testimonials.php:23
+msgid "Product quality is exactly like the photo. Will order again."
+msgstr ""
+
+#: patterns/testimonials.php:23
+msgid "Tanvir Hasan"
+msgstr ""
+
+#: patterns/testimonials.php:23
+msgid "Dhaka"
+msgstr ""
+
+#: patterns/testimonials.php:23
+msgid "WhatsApp support replied in minutes and helped me choose the size."
+msgstr ""
+
+#: patterns/testimonials.php:23
+msgid "Sharmin Akter"
+msgstr ""
+
+#: patterns/testimonials.php:23
+msgid "Chattogram"
+msgstr ""
+
+#: patterns/testimonials.php:23
+msgid "Best price I found online, and the product is original. Highly recommended."
+msgstr ""
+
+#: patterns/testimonials.php:23
+msgid "Ariful Islam"
+msgstr ""
+
+#: patterns/testimonials.php:23
+msgid "Khulna"
+msgstr ""
+
+#: patterns/testimonials.php:23
+msgid "Delivery charge was fair and packaging was very good."
+msgstr ""
+
+#: patterns/testimonials.php:23
+msgid "Nusrat Jahan"
+msgstr ""
+
+#: patterns/testimonials.php:23
+msgid "Sylhet"
+msgstr ""
+
+#: patterns/trust-badges.php:3
+msgctxt "Pattern title"
+msgid "Trust Badges"
+msgstr ""
+
+#: patterns/trust-badges.php:6
+msgctxt "Pattern description"
+msgid "COD, mobile banking, delivery and returns trust strip."
+msgstr ""
+
+#: patterns/trust-badges.php:17
+msgid "Pay when your parcel arrives"
+msgstr ""
+
+#: patterns/trust-badges.php:17
+msgid "bKash · Nagad · Rocket"
+msgstr ""
+
+#: patterns/trust-badges.php:17
+msgid "Easy mobile banking payment"
+msgstr ""
+
+#: patterns/trust-badges.php:17
+msgid "Fast Delivery"
+msgstr ""
+
+#: patterns/trust-badges.php:17
+msgid "Dhaka 24h · Outside 48–72h"
+msgstr ""
+
+#: patterns/trust-badges.php:17
+msgid "Easy Returns"
+msgstr ""
+
+#: patterns/trust-badges.php:17
+msgid "7-day return for damaged items"
+msgstr ""
+
+#: patterns/whatsapp-cta.php:3
+msgctxt "Pattern title"
+msgid "WhatsApp Order CTA"
+msgstr ""
+
+#: patterns/whatsapp-cta.php:6
+msgctxt "Pattern description"
+msgid "WhatsApp ordering call to action."
+msgstr ""
+
+#: patterns/whatsapp-cta.php:15
+msgid "Prefer ordering on WhatsApp?"
+msgstr ""
+
+#: patterns/whatsapp-cta.php:16
+msgid "Send us the product name or screenshot — we reply within minutes, 9am to 9pm every day."
+msgstr ""
+
+#: patterns/whatsapp-cta.php:17
+msgid "Chat on WhatsApp"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Bazar Green"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Amber"
+msgstr ""
+
+#: theme.json
+#: styles/charcoal-orange.json
+#: styles/navy-premium.json
+#: styles/rose-pink.json
+#: styles/royal-purple.json
+#: styles/warm-terracotta.json
+msgctxt "Color name"
+msgid "Deep Ink"
+msgstr ""
+
+#: theme.json
+#: styles/charcoal-orange.json
+#: styles/navy-premium.json
+#: styles/rose-pink.json
+#: styles/royal-purple.json
+#: styles/warm-terracotta.json
+msgctxt "Color name"
+msgid "Muted"
+msgstr ""
+
+#: theme.json
+#: styles/charcoal-orange.json
+#: styles/navy-premium.json
+#: styles/rose-pink.json
+#: styles/royal-purple.json
+#: styles/warm-terracotta.json
+msgctxt "Color name"
+msgid "Surface"
+msgstr ""
+
+#: theme.json
+#: styles/charcoal-orange.json
+#: styles/navy-premium.json
+#: styles/rose-pink.json
+#: styles/royal-purple.json
+#: styles/warm-terracotta.json
+msgctxt "Color name"
+msgid "Border"
+msgstr ""
+
+#: theme.json
+#: styles/charcoal-orange.json
+#: styles/navy-premium.json
+#: styles/rose-pink.json
+#: styles/royal-purple.json
+#: styles/warm-terracotta.json
+msgctxt "Color name"
+msgid "White"
+msgstr ""
+
+#: theme.json
+#: styles/charcoal-orange.json
+#: styles/navy-premium.json
+#: styles/rose-pink.json
+#: styles/royal-purple.json
+#: styles/warm-terracotta.json
+msgctxt "Color name"
+msgid "Primary Dark"
+msgstr ""
+
+#: theme.json
+#: styles/charcoal-orange.json
+#: styles/navy-premium.json
+#: styles/rose-pink.json
+#: styles/royal-purple.json
+#: styles/warm-terracotta.json
+msgctxt "Color name"
+msgid "Sale Red"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Hero Green"
+msgstr ""
+
+#: theme.json
+#: styles/charcoal-orange.json
+#: styles/navy-premium.json
+#: styles/rose-pink.json
+#: styles/royal-purple.json
+#: styles/warm-terracotta.json
+msgctxt "Gradient name"
+msgid "Offer Amber"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Body"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Bangla"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Heading"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "System"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Huge"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "2"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "3"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "4"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "5"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "6"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "7"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Card"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Card Hover"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Mobile Shop Bar"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Cart"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Checkout"
+msgstr ""
+
+#: styles/charcoal-orange.json
+msgctxt "Style variation name"
+msgid "Charcoal Orange"
+msgstr ""
+
+#: styles/charcoal-orange.json
+#: styles/navy-premium.json
+#: styles/rose-pink.json
+#: styles/royal-purple.json
+#: styles/warm-terracotta.json
+msgctxt "Color name"
+msgid "Primary"
+msgstr ""
+
+#: styles/charcoal-orange.json
+#: styles/navy-premium.json
+#: styles/rose-pink.json
+#: styles/royal-purple.json
+#: styles/warm-terracotta.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr ""
+
+#: styles/charcoal-orange.json
+#: styles/navy-premium.json
+#: styles/rose-pink.json
+#: styles/royal-purple.json
+#: styles/warm-terracotta.json
+msgctxt "Gradient name"
+msgid "Hero"
+msgstr ""
+
+#: styles/navy-premium.json
+msgctxt "Style variation name"
+msgid "Navy Premium"
+msgstr ""
+
+#: styles/rose-pink.json
+msgctxt "Style variation name"
+msgid "Rose Pink"
+msgstr ""
+
+#: styles/royal-purple.json
+msgctxt "Style variation name"
+msgid "Royal Purple"
+msgstr ""
+
+#: styles/warm-terracotta.json
+msgctxt "Style variation name"
+msgid "Warm Terracotta"
+msgstr ""
+
+msgid "bKash payment logo"
+msgstr ""
+
+msgid "Nagad payment logo"
+msgstr ""
+
+msgid "Rocket payment logo"
+msgstr ""
+
+msgid "Cash on Delivery payment logo"
+msgstr ""
+
+msgid "Brand Seven"
+msgstr ""
+
+msgid "Brand Eight"
+msgstr ""
+
+msgid "Brand Nine"
+msgstr ""
+
+msgid "Brand Ten"
+msgstr ""
+
+msgid "Easy to order on my phone, and they called to confirm before delivery."
+msgstr ""
+
+msgid "Kamrul Hasan"
+msgstr ""
+
+msgid "Rajshahi"
+msgstr ""
+
+msgid "Previous"
+msgstr ""
+
+msgid "Next"
+msgstr ""
+
+msgid "Showing %d products"
+msgstr ""
+
+msgid "Showing 1 product"
+msgstr ""
+
+msgid "%d reviews"
+msgstr ""
+
+msgid "All Categories"
+msgstr ""
+
+msgid "Back to Home"
+msgstr ""
+
+msgid "Shop Now"
+msgstr ""
+
+msgid "Popular categories:"
+msgstr ""
+
+msgid "দুঃখিত, পেজটি খুঁজে পাওয়া যায়নি।"
+msgstr ""
+
+msgid "Save %s"
+msgstr ""
+
+msgid "Up to 40% off today"
+msgstr ""
+
+msgid "Fresh stock every week"
+msgstr ""
+
+#: functions.php
+msgid "Categories"
+msgstr ""
+
+#: functions.php
+msgid "Buy Now"
+msgstr ""
+
+#: patterns/category-nav.php
+msgid "Login / Account"
+msgstr ""
+
+#: patterns/category-nav.php
+msgid "Contact us"
+msgstr ""
+
+msgid "Search"
+msgstr ""
+
+msgid "Search for products, brands and more…"
+msgstr ""
+
+msgid "Search for products…"
+msgstr ""
+
+msgid "Your wishlist is empty. Tap the heart on any product to save it here."
+msgstr ""
+
+msgid "Continue shopping"
+msgstr ""
+
+msgid "Remove"
+msgstr ""
+
+msgid "Loading…"
+msgstr ""
+
+msgid "Select options"
+msgstr ""

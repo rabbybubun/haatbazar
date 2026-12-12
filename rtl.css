@@ -1,0 +1,11 @@
+/*
+HaatBazar RTL styles. Loaded automatically by WordPress for RTL locales
+(Arabic, Hebrew, Urdu, etc.). Layout uses flex/grid, so most mirroring is
+automatic; these rules fix directional details.
+*/
+body{direction:rtl;unicode-bidi:embed}
+.hb-section-head h2::after{left:auto;right:0}
+.hb-carousel{scroll-snap-type:x proximity}
+.hb-catnav .wp-block-navigation-item__content{text-align:right}
+.hb-announce .alignwide{animation-direction:reverse}
+.woocommerce ul.products li.product .price del{margin-right:0;margin-left:.35rem}

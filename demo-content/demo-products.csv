@@ -1,0 +1,19 @@
+Type,SKU,Name,Published,Is featured?,Visibility in catalog,Short description,Description,Regular price,Sale price,Categories,Tags,In stock?,Stock
+simple,HB-DEMO-01,Premium Cotton Panjabi,1,1,visible,"Soft breathable cotton panjabi, perfect for Eid and daily wear. Sizes M-XXL.","Soft breathable cotton panjabi, perfect for Eid and daily wear. Sizes M-XXL.",1850,1450,Fashion,demo,1,50
+simple,HB-DEMO-02,Women's Georgette Three Piece,1,1,visible,Elegant georgette three piece with embroidered dupatta.,Elegant georgette three piece with embroidered dupatta.,2650,1990,Fashion,demo,1,50
+simple,HB-DEMO-03,Men's Casual T-Shirt (Pack of 2),1,0,visible,"100% cotton round-neck t-shirts, bio-washed for softness.","100% cotton round-neck t-shirts, bio-washed for softness.",990,750,Fashion,demo,1,50
+simple,HB-DEMO-04,Wireless Bluetooth Earbuds,1,1,visible,Bluetooth 5.3 earbuds with 30-hour case battery and clear bass.,Bluetooth 5.3 earbuds with 30-hour case battery and clear bass.,2450,1690,Gadgets,demo,1,50
+simple,HB-DEMO-05,Fast Charging Power Bank 20000mAh,1,0,visible,"22.5W fast charge, dual output, LED display.","22.5W fast charge, dual output, LED display.",2150,1590,Gadgets,demo,1,50
+simple,HB-DEMO-06,Smart Watch with Calling,1,1,visible,"AMOLED display, Bluetooth calling, heart-rate and SpO2 tracking.","AMOLED display, Bluetooth calling, heart-rate and SpO2 tracking.",3990,2790,Gadgets,demo,1,50
+simple,HB-DEMO-07,Non-Stick Frying Pan 28cm,1,0,visible,"5-layer non-stick coating, induction friendly, glass lid included.","5-layer non-stick coating, induction friendly, glass lid included.",1450,1090,Home & Living,demo,1,50
+simple,HB-DEMO-08,Cotton Bedsheet King Size,1,1,visible,"King size bedsheet with 2 pillow covers, colour guaranteed.","King size bedsheet with 2 pillow covers, colour guaranteed.",2250,1750,Home & Living,demo,1,50
+simple,HB-DEMO-09,LED Table Lamp Rechargeable,1,0,visible,"3 brightness modes, USB rechargeable, eye-care light.","3 brightness modes, USB rechargeable, eye-care light.",1250,890,Home & Living,demo,1,50
+simple,HB-DEMO-10,Vitamin C Face Serum 30ml,1,1,visible,Brightening vitamin C serum for all skin types.,Brightening vitamin C serum for all skin types.,890,650,Beauty & Care,demo,1,50
+simple,HB-DEMO-11,Organic Coconut Hair Oil 200ml,1,0,visible,"Cold-pressed coconut oil for strong, shiny hair.","Cold-pressed coconut oil for strong, shiny hair.",550,420,Beauty & Care,demo,1,50
+simple,HB-DEMO-12,Baby Diaper Pants M (40 pcs),1,1,visible,"Super absorbent diaper pants, 6-11kg, leak guard.","Super absorbent diaper pants, 6-11kg, leak guard.",1150,950,Baby & Kids,demo,1,50
+simple,HB-DEMO-13,Kids Cotton Dress Set,1,0,visible,"Soft cotton dress set for 2-5 years, skin friendly.","Soft cotton dress set for 2-5 years, skin friendly.",1350,990,Baby & Kids,demo,1,50
+simple,HB-DEMO-14,Premium Miniket Rice 5kg,1,0,visible,"Fine grain miniket rice, cleaned and polished.","Fine grain miniket rice, cleaned and polished.",420,385,Grocery,demo,1,50
+simple,HB-DEMO-15,Pure Mustard Oil 1L,1,1,visible,"Wood-pressed pure mustard oil, no additives.","Wood-pressed pure mustard oil, no additives.",340,310,Grocery,demo,1,50
+simple,HB-DEMO-16,Organic Honey 500g,1,0,visible,Raw natural honey collected from Sundarbans flowers.,Raw natural honey collected from Sundarbans flowers.,750,620,Grocery,demo,1,50
+simple,HB-DEMO-17,Running Shoes for Men,1,0,visible,"Lightweight breathable running shoes, sizes 39-44.","Lightweight breathable running shoes, sizes 39-44.",3250,2490,Fashion,demo,1,50
+simple,HB-DEMO-18,USB-C Fast Charger 25W,1,0,visible,25W PD fast charger with braided USB-C cable.,25W PD fast charger with braided USB-C cable.,850,590,Gadgets,demo,1,50

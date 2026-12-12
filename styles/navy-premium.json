@@ -1,0 +1,68 @@
+{
+ "$schema": "https://schemas.wp.org/trunk/theme.json",
+ "version": 3,
+ "title": "Navy Premium",
+ "settings": {
+  "color": {
+   "palette": [
+    {
+     "slug": "primary",
+     "color": "#14335F",
+     "name": "Primary"
+    },
+    {
+     "slug": "accent",
+     "color": "#38BDF8",
+     "name": "Accent"
+    },
+    {
+     "slug": "dark",
+     "color": "#0B1B33",
+     "name": "Deep Ink"
+    },
+    {
+     "slug": "muted",
+     "color": "#5A6472",
+     "name": "Muted"
+    },
+    {
+     "slug": "surface",
+     "color": "#F4F6F9",
+     "name": "Surface"
+    },
+    {
+     "slug": "border",
+     "color": "#DCE3EC",
+     "name": "Border"
+    },
+    {
+     "slug": "white",
+     "color": "#FFFFFF",
+     "name": "White"
+    },
+    {
+     "slug": "primary-dark",
+     "color": "#0B1B33",
+     "name": "Primary Dark"
+    },
+    {
+     "slug": "sale",
+     "color": "#E02424",
+     "name": "Sale Red"
+    }
+   ],
+   "gradients": [
+    {
+     "slug": "hero",
+     "gradient": "linear-gradient(135deg,#14335F 0%,#0B1B33 100%)",
+     "name": "Hero"
+    },
+    {
+     "slug": "offer",
+     "gradient": "linear-gradient(120deg,#F5A300 0%,#FFC94D 100%)",
+     "name": "Offer Amber"
+    }
+   ]
+  }
+ }
+}

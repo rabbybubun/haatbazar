@@ -1,0 +1,56 @@
+<!-- wp:template-part {"slug":"header","theme":"haatbazar","tagName":"header"} /-->
+<!-- wp:group {"tagName":"main","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"0","bottom":"3rem","left":"0","right":"0"}}}} -->
+<main class="wp-block-group" style="padding-top:0;padding-right:0;padding-bottom:3rem;padding-left:0">
+<!-- wp:group {"className":"hb-search-hero hb-blog-hero","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"2.5rem","bottom":"2.5rem","left":"1.25rem","right":"1.25rem"}}}} -->
+<div class="wp-block-group hb-search-hero hb-blog-hero" style="padding-top:2.5rem;padding-right:1.25rem;padding-bottom:2.5rem;padding-left:1.25rem">
+<!-- wp:query-title {"type":"archive","align":"wide","level":1} /-->
+<!-- wp:paragraph {"align":"wide","textColor":"muted"} --><p class="alignwide has-muted-color has-text-color">Shopping tips, product guides and stories from our bazar.</p><!-- /wp:paragraph -->
+<!-- wp:search {"label":"Search articles","showLabel":false,"placeholder":"Search articles…","buttonText":"Search","buttonPosition":"button-inside","align":"wide","className":"hb-search-form"} /-->
+<!-- wp:categories {"align":"wide","className":"hb-blog-cats"} /-->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"2rem","left":"1.25rem","right":"1.25rem"}}}} -->
+<div class="wp-block-group" style="padding-top:2rem;padding-right:1.25rem;padding-bottom:0;padding-left:1.25rem">
+<!-- wp:query {"query":{"perPage":1,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","inherit":false},"align":"wide"} -->
+<div class="wp-block-query alignwide">
+<!-- wp:post-template -->
+<!-- wp:group {"className":"hb-card hb-featured-post","layout":{"type":"constrained"}} -->
+<div class="wp-block-group hb-card hb-featured-post">
+<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/8","style":{"border":{"radius":"14px"}}} /-->
+<!-- wp:post-terms {"term":"category","className":"hb-cat-chip"} /-->
+<!-- wp:post-title {"isLink":true,"level":2,"fontSize":"x-large"} /-->
+<!-- wp:post-excerpt {"excerptLength":30} /-->
+<!-- wp:group {"className":"hb-post-meta","layout":{"type":"flex","flexWrap":"wrap"},"fontSize":"small","textColor":"muted"} --><div class="wp-block-group hb-post-meta has-muted-color has-text-color has-small-font-size"><!-- wp:post-author-name /--><!-- wp:post-date /--><span class="hb-read-time"></span></div><!-- /wp:group -->
+<!-- wp:read-more {"content":"Read more →","className":"hb-read-more"} /-->
+</div>
+<!-- /wp:group -->
+<!-- /wp:post-template -->
+<!-- wp:query-no-results -->
+<!-- wp:paragraph --><p>No articles found yet.</p><!-- /wp:paragraph -->
+<!-- /wp:query-no-results -->
+</div>
+<!-- /wp:query -->
+<!-- wp:query {"query":{"perPage":9,"pages":0,"offset":1,"postType":"post","order":"desc","orderBy":"date","inherit":false},"align":"wide"} -->
+<div class="wp-block-query alignwide">
+<!-- wp:post-template {"layout":{"type":"grid","columnCount":3}} -->
+<!-- wp:group {"className":"hb-card hb-post-card","layout":{"type":"constrained"}} -->
+<div class="wp-block-group hb-card hb-post-card">
+<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/10","style":{"border":{"radius":"12px"}}} /-->
+<!-- wp:post-terms {"term":"category","className":"hb-cat-chip"} /-->
+<!-- wp:post-title {"isLink":true,"level":3,"fontSize":"large"} /-->
+<!-- wp:post-excerpt {"excerptLength":18} /-->
+<!-- wp:group {"className":"hb-post-meta","layout":{"type":"flex","flexWrap":"wrap"},"fontSize":"small","textColor":"muted"} --><div class="wp-block-group hb-post-meta has-muted-color has-text-color has-small-font-size"><!-- wp:post-author-name /--><!-- wp:post-date /--><span class="hb-read-time"></span></div><!-- /wp:group -->
+<!-- wp:read-more {"content":"Read more →","className":"hb-read-more"} /-->
+</div>
+<!-- /wp:group -->
+<!-- /wp:post-template -->
+<!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"center"},"className":"hb-pagination"} -->
+<!-- wp:query-pagination-previous /--><!-- wp:query-pagination-numbers /--><!-- wp:query-pagination-next /-->
+<!-- /wp:query-pagination -->
+</div>
+<!-- /wp:query -->
+</div>
+<!-- /wp:group -->
+</main>
+<!-- /wp:group -->
+<!-- wp:template-part {"slug":"footer","theme":"haatbazar","tagName":"footer"} /-->

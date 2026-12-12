@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="HaatBazar logo">
+<rect width="512" height="512" rx="112" fill="#0B6E4F"/>
+<!-- market awning -->
+<path d="M96 196 L140 104 H372 L416 196 Z" fill="#F5A300"/>
+<path d="M140 104 L196 196 H156 L116 196 Z" fill="#FFFFFF" opacity=".92"/>
+<path d="M252 104 L268 196 H228 L212 196 Z" fill="#FFFFFF" opacity=".92"/>
+<path d="M364 104 L396 196 H356 L324 196 Z" fill="#FFFFFF" opacity=".92"/>
+<circle cx="124" cy="206" r="28" fill="#F5A300"/><circle cx="180" cy="206" r="28" fill="#FFFFFF"/>
+<circle cx="236" cy="206" r="28" fill="#F5A300"/><circle cx="292" cy="206" r="28" fill="#FFFFFF"/>
+<circle cx="348" cy="206" r="28" fill="#F5A300"/><circle cx="392" cy="206" r="24" fill="#FFFFFF"/>
+<!-- basket -->
+<path d="M128 268 H384 L356 404 Q352 424 332 424 H180 Q160 424 156 404 Z" fill="#FFFFFF"/>
+<path d="M176 300 L196 392 M256 300 V392 M336 300 L316 392" stroke="#0B6E4F" stroke-width="18" stroke-linecap="round"/>
+<rect x="112" y="244" width="288" height="34" rx="17" fill="#F5A300"/>
+</svg>

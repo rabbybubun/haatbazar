@@ -1,0 +1,49 @@
+<!-- wp:template-part {"slug":"header","theme":"haatbazar","tagName":"header"} /-->
+<!-- wp:group {"tagName":"main","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"0","bottom":"3rem","left":"0","right":"0"}}}} -->
+<main class="wp-block-group" style="padding-top:0;padding-right:0;padding-bottom:3rem;padding-left:0">
+<!-- wp:group {"className":"hb-search-hero","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"2.5rem","bottom":"2.5rem","left":"1.25rem","right":"1.25rem"}}}} -->
+<div class="wp-block-group hb-search-hero" style="padding-top:2.5rem;padding-right:1.25rem;padding-bottom:2.5rem;padding-left:1.25rem">
+<!-- wp:query-title {"type":"search","align":"wide","level":1} /-->
+<!-- wp:paragraph {"align":"wide","className":"hb-search-count","textColor":"muted"} --><p class="alignwide hb-search-count has-muted-color has-text-color"></p><!-- /wp:paragraph -->
+<!-- wp:search {"label":"Search products","showLabel":false,"placeholder":"Search for products, brands and more…","buttonText":"Search","buttonPosition":"button-inside","align":"wide","className":"hb-search hb-search-form"} /-->
+<!-- wp:paragraph {"align":"wide","className":"hb-popular-searches","fontSize":"small"} --><p class="alignwide hb-popular-searches has-small-font-size"><strong>Popular searches:</strong> <a href="/?s=honey">Honey</a> <a href="/?s=earbuds">Earbuds</a> <a href="/?s=panjabi">Panjabi</a> <a href="/?s=rice">Rice</a> <a href="/?s=oil">Oil</a></p><!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"2rem","left":"1.25rem","right":"1.25rem"}}}} -->
+<div class="wp-block-group" style="padding-top:2rem;padding-right:1.25rem;padding-bottom:0;padding-left:1.25rem">
+<!-- wp:woocommerce/product-collection {"query":{"perPage":12,"pages":0,"offset":0,"postType":"product","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":true},"displayLayout":{"type":"flex","columns":4,"shrinkColumns":true},"align":"wide","className":"hb-search-results"} -->
+<div class="wp-block-woocommerce-product-collection alignwide hb-search-results">
+<!-- wp:woocommerce/product-template -->
+<!-- wp:paragraph {"className":"hb-wishlist-btn"} --><p class="hb-wishlist-btn"><a href="/wishlist/" aria-label="Add to wishlist">&#9829;</a></p><!-- /wp:paragraph -->
+<!-- wp:woocommerce/product-image {"showSaleBadge":true,"saleBadgeAlign":"right"} /-->
+<!-- wp:post-title {"isLink":true,"level":3,"fontSize":"medium"} /-->
+<!-- wp:woocommerce/product-rating /-->
+<!-- wp:woocommerce/product-price /-->
+<!-- wp:woocommerce/product-button /-->
+<!-- /wp:woocommerce/product-template -->
+<!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"center"},"className":"hb-pagination"} -->
+<!-- wp:query-pagination-previous /--><!-- wp:query-pagination-numbers /--><!-- wp:query-pagination-next /-->
+<!-- /wp:query-pagination -->
+<!-- wp:query-no-results -->
+<!-- wp:group {"className":"hb-no-results","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"2rem","bottom":"2rem","left":"1.5rem","right":"1.5rem"}}}} -->
+<div class="wp-block-group hb-no-results" style="padding-top:2rem;padding-right:1.5rem;padding-bottom:2rem;padding-left:1.5rem">
+<!-- wp:heading {"textAlign":"center","level":2} --><h2 class="wp-block-heading has-text-align-center">No products found</h2><!-- /wp:heading -->
+<!-- wp:paragraph {"align":"center","textColor":"muted"} --><p class="has-text-align-center has-muted-color has-text-color">Check your spelling, try a shorter word, or browse a category below.</p><!-- /wp:paragraph -->
+<!-- wp:buttons {"layout":{"type":"flex","flexWrap":"wrap","justifyContent":"center"}} --><div class="wp-block-buttons"><!-- wp:button {"className":"is-style-outline"} --><div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/product-category/fashion/">Fashion</a></div><!-- /wp:button --><!-- wp:button {"className":"is-style-outline"} --><div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/product-category/gadgets/">Gadgets</a></div><!-- /wp:button --><!-- wp:button {"className":"is-style-outline"} --><div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/product-category/home-living/">Home &amp; Living</a></div><!-- /wp:button --><!-- wp:button {"className":"is-style-outline"} --><div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/product-category/grocery/">Grocery</a></div><!-- /wp:button --><!-- wp:button --><div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/shop/">Browse all products</a></div><!-- /wp:button --></div><!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+<!-- /wp:query-no-results -->
+</div>
+<!-- /wp:woocommerce/product-collection -->
+<!-- wp:group {"align":"wide","className":"hb-no-results hb-no-results-fallback","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"2rem","bottom":"2rem","left":"1.5rem","right":"1.5rem"}}}} -->
+<div class="wp-block-group alignwide hb-no-results hb-no-results-fallback" style="padding-top:2rem;padding-right:1.5rem;padding-bottom:2rem;padding-left:1.5rem">
+<!-- wp:heading {"textAlign":"center","level":2} --><h2 class="wp-block-heading has-text-align-center">No products found</h2><!-- /wp:heading -->
+<!-- wp:paragraph {"align":"center","textColor":"muted"} --><p class="has-text-align-center has-muted-color has-text-color">Check your spelling, try a shorter word, or browse a category below.</p><!-- /wp:paragraph -->
+<!-- wp:buttons {"layout":{"type":"flex","flexWrap":"wrap","justifyContent":"center"}} --><div class="wp-block-buttons"><!-- wp:button {"className":"is-style-outline"} --><div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/product-category/fashion/">Fashion</a></div><!-- /wp:button --><!-- wp:button {"className":"is-style-outline"} --><div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/product-category/gadgets/">Gadgets</a></div><!-- /wp:button --><!-- wp:button {"className":"is-style-outline"} --><div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/product-category/grocery/">Grocery</a></div><!-- /wp:button --><!-- wp:button --><div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/shop/">Browse all products</a></div><!-- /wp:button --></div><!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</main>
+<!-- /wp:group -->
+<!-- wp:template-part {"slug":"footer","theme":"haatbazar","tagName":"footer"} /-->

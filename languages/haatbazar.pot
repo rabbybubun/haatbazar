@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "POT-Creation-Date: 2026-12-12T10:45:18+00:00\n"
-"Project-Id-Version: HaatBazar 1.0.0\n"
+"Project-Id-Version: HaatBazar 1.0.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/haatbazar\n"
 "X-Domain: haatbazar\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -21,7 +21,7 @@ msgstr ""
 
 #. Theme URI of the theme
 #: style.css:3
-msgid "https://smrabby.com/haatbazar/"
+msgid "https://haatbazar.smrabby.com/"
 msgstr ""
 
 #. Description of the theme

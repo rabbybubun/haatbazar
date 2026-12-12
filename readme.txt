@@ -3,7 +3,7 @@ Contributors: smrabby
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Tags: e-commerce, block-patterns, full-site-editing, translation-ready, accessibility-ready
@@ -147,6 +147,9 @@ Yes. An original HaatBazar logo (market awning + basket, Bazar Green and amber) 
 Each homepage section links to its matching shop view: Shop by category and Popular brands go to /shop/, Featured products and Best sellers go to /shop/?orderby=popularity, New arrivals goes to /shop/?orderby=date, Flash Sale ("Grab the deal") and Combo offers go to the Offers category (/product-category/offers/ — create an "Offers" product category and add your sale/combo products to it), Related products goes to /shop/, and What customers say goes to /shop/ (reviews live on each product page; point it to your own reviews page in the Site Editor if you create one). All links are editable in the Site Editor.
 
 == Changelog ==
+
+= 1.0.2 =
+* Corrected the Theme URI to https://haatbazar.smrabby.com/ (the live demo and documentation site). The previous Theme URI pointed to a page that did not exist.
 
 = 1.0.1 =
 * Removed the Documentation and Changelog links from the default header pages menu and mobile drawer (those pages exist only on the demo site, so the links would be broken on a fresh install). The default menu is now About, Terms, Refund, Contact and Track Order; documentation and changelog links remain in this readme.

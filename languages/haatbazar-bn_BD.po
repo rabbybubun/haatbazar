@@ -23,8 +23,8 @@ msgstr "হাটবাজার"
 
 #. Theme URI of the theme
 #: style.css:3
-msgid "https://smrabby.com/haatbazar/"
-msgstr "https://smrabby.com/haatbazar/"
+msgid "https://haatbazar.smrabby.com/"
+msgstr "https://haatbazar.smrabby.com/"
 
 #. Description of the theme
 #: style.css:6
